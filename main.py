@@ -2,28 +2,26 @@
 
 Writes one apology note (at most 500 characters) to entry.txt.
 
-Second seed, submitted first as the visible entry while the head
-line stays local until the final minutes. It came out of the first
-writing round and held up in the high-effort elite pool: the peace
-lily was never an oracle, it was thirsty, and Edith knew all along.
+Head line, kept local until the final minutes so it cannot be
+copied. It led the first writing round and both high-effort elite
+pools: three hours of Speak with Plants spent on the wizard's
+divorce, and the basil only ever got to mention a single bee.
 """
 
 import os
 
-TEXT = """Dear Peace Lily,
+TEXT = """Dear Basil,
 
-I'm sorry I mistook you for an oracle. Every Sunday I'd ask if I ought to propose to Edith, and every Sunday you'd faint dead away.
+I'm sorry I cast Speak with Plants and spent all three hours of the enchantment telling you about my divorce.
 
-This morning I caught Edith watering you on her way out. Apparently she does this every Sunday just after I leave for the Council of Wizards.
+I was halfway up the stairs when I heard, in the last few seconds of the spell, "I had a day, too."
 
-I've put you in a bigger pot with a saucer of your own.
+I've sold my second-best wand to buy us another three hours. The kettle's on. You were saying, just before I cut you off, that a bee came in.
 
-I asked Edith.
-
-She said, "I thought we were waiting for the lily."
+Was it the one you knew?
 
 Yours,
-Oswin"""
+Edwin"""
 
 
 def write_entry():
